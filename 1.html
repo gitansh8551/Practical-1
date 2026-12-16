@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Client and Server</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #eef2ff;
+      margin: 0;
+    }
+    header {
+      background-color: #4f46e5;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .arrow {
+      text-align: center;
+      color: #4f46e5;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+    h2 {
+      color: #4f46e5;
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>How the Web Works</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Client</h2>
+      <p>The browser asks for a web page.</p>
+    </div>
+
+    <p class="arrow">&#8595; HTTP Request: GET /index.html</p>
+
+    <div class="card">
+      <h2>Server</h2>
+      <p>The server finds the page and sends it back.</p>
+    </div>
+
+    <p class="arrow">&#8593; HTTP Response: 200 OK</p>
+
+    <p style="text-align:center">Press F12 and open the Network tab to see real requests.</p>
+  </div>
+
+</body>
+</html>
